@@ -1,0 +1,57 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Aster Vale brand icon</title>
+  <desc id="desc">A glowing abstract monogram icon with a spotlight-inspired brand mark.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#02040C"/>
+      <stop offset="100%" stop-color="#070B17"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 420) rotate(90) scale(240 320)">
+      <stop stop-color="#F59E0B" stop-opacity="0.96"/>
+      <stop offset="0.5" stop-color="#FB7185" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#040712" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="letter" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#FFF7D5"/>
+      <stop offset="100%" stop-color="#F9A8D4"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+
+  <g opacity="0.78">
+    <circle cx="146" cy="190" r="10" fill="#F5C24E"/>
+    <circle cx="226" cy="160" r="8" fill="#F9A8D4"/>
+    <circle cx="972" cy="168" r="11" fill="#67E8F9"/>
+    <circle cx="1046" cy="198" r="7" fill="#FDE68A"/>
+    <circle cx="120" cy="690" r="12" fill="#C084FC"/>
+    <circle cx="1048" cy="688" r="10" fill="#FDE68A"/>
+  </g>
+
+  <g filter="url(#blur)">
+    <circle cx="600" cy="420" r="220" fill="url(#orb)"/>
+  </g>
+
+  <g>
+    <circle cx="600" cy="420" r="204" fill="#030712" opacity="0.9"/>
+    <circle cx="600" cy="420" r="176" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+    <circle cx="600" cy="420" r="112" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(600 420)">
+    <path d="M-72 -104L0 -46L72 -104L16 -4H-16L-72 -104Z" fill="url(#letter)"/>
+    <path d="M-44 40H44L-6 116H6L-44 40Z" fill="url(#letter)"/>
+    <path d="M-34 -8H36" stroke="#FFF7D5" stroke-width="12" stroke-linecap="round" opacity="0.82"/>
+  </g>
+
+  <g opacity="0.7">
+    <path d="M258 602H900" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+    <path d="M332 628H826" stroke="#FB7185" stroke-width="7" stroke-linecap="round"/>
+    <rect x="298" y="604" width="164" height="12" rx="6" fill="#FFF7D5" opacity="0.52"/>
+    <rect x="738" y="604" width="164" height="12" rx="6" fill="#FFF7D5" opacity="0.52"/>
+  </g>
+</svg>
